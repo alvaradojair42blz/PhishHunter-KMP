@@ -1,0 +1,25 @@
+# ==============================================================================
+# PhishHunter-KMP - Base de firmas de detección (patrones de prueba y análisis)
+# Una firma por línea. Las líneas vacías y las que inician con '#' se ignoran.
+# ==============================================================================
+
+# --- Autenticación y suplantación de acceso ---
+login-secure
+update-account
+verify-credentials
+confirm-identity
+account-suspended
+reset-password
+
+# --- Formularios y captura de datos sensibles ---
+type="password"
+name="password"
+credit-card
+cvv
+security-code
+
+# --- Redirecciones y comportamiento sospechoso en scripts ---
+window.location
+document.cookie
+eval()
+fromCharCode
